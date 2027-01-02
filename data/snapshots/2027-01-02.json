@@ -1,0 +1,1308 @@
+{
+  "count": 7,
+  "date": "2027-01-02",
+  "repositories": [
+    {
+      "captured_at_utc": "2027-01-02T09:01:00.778097+00:00",
+      "clones_14d_total": 55135,
+      "clones_14d_unique": 2072,
+      "default_branch": "master",
+      "forks": 28,
+      "latest_release": "v4.2.0",
+      "open_issues": 10,
+      "open_pull_requests": 8,
+      "paths_error": "",
+      "paths_status": "ok",
+      "popular_paths": [
+        {
+          "count": 24,
+          "path": "/tropicsquare/libtropic",
+          "title": "Overview",
+          "uniques": 18
+        },
+        {
+          "count": 7,
+          "path": "/tropicsquare/libtropic/forks",
+          "title": "/forks",
+          "uniques": 7
+        },
+        {
+          "count": 4,
+          "path": "/tropicsquare/libtropic/releases/tag/v4.2.0",
+          "title": "/releases/tag/v4.2.0",
+          "uniques": 3
+        },
+        {
+          "count": 3,
+          "path": "/tropicsquare/libtropic/blob/master/CHANGELOG.md",
+          "title": "/blob/master/CHANGELOG.md",
+          "uniques": 3
+        },
+        {
+          "count": 3,
+          "path": "/tropicsquare/libtropic/tree/master/src",
+          "title": "/tree/master/src",
+          "uniques": 3
+        },
+        {
+          "count": 3,
+          "path": "/tropicsquare/libtropic/tree/master",
+          "title": "/tree/master",
+          "uniques": 1
+        },
+        {
+          "count": 3,
+          "path": "/tropicsquare/libtropic/tree/master/docs/tutorials",
+          "title": "/tree/master/docs/tutorials",
+          "uniques": 1
+        },
+        {
+          "count": 2,
+          "path": "/tropicsquare/libtropic/blob/master/README.md",
+          "title": "/blob/master/README.md",
+          "uniques": 2
+        },
+        {
+          "count": 2,
+          "path": "/tropicsquare/libtropic/commits/master/README.md",
+          "title": "/commits/master/README.md",
+          "uniques": 2
+        },
+        {
+          "count": 2,
+          "path": "/tropicsquare/libtropic/issues",
+          "title": "/issues",
+          "uniques": 2
+        }
+      ],
+      "popular_referrers": [
+        {
+          "count": 8,
+          "referrer": "github.com",
+          "uniques": 6
+        },
+        {
+          "count": 7,
+          "referrer": "Google",
+          "uniques": 5
+        },
+        {
+          "count": 2,
+          "referrer": "tropicsquare.github.io",
+          "uniques": 2
+        },
+        {
+          "count": 1,
+          "referrer": "DuckDuckGo",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "tropicsquare.com",
+          "uniques": 1
+        }
+      ],
+      "pushed_at": "2026-11-11T11:14:45Z",
+      "referrers_error": "",
+      "referrers_status": "ok",
+      "repository": "tropicsquare/libtropic",
+      "stars": 51,
+      "traffic_daily": [
+        {
+          "clones_total": 1934,
+          "clones_unique": 117,
+          "date": "2026-12-19",
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 2489,
+          "clones_unique": 124,
+          "date": "2026-12-20",
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 7553,
+          "clones_unique": 206,
+          "date": "2026-12-21",
+          "views_total": 16,
+          "views_unique": 4
+        },
+        {
+          "clones_total": 5775,
+          "clones_unique": 189,
+          "date": "2026-12-22",
+          "views_total": 3,
+          "views_unique": 3
+        },
+        {
+          "clones_total": 6082,
+          "clones_unique": 148,
+          "date": "2026-12-23",
+          "views_total": 10,
+          "views_unique": 5
+        },
+        {
+          "clones_total": 4595,
+          "clones_unique": 156,
+          "date": "2026-12-24",
+          "views_total": 9,
+          "views_unique": 6
+        },
+        {
+          "clones_total": 3273,
+          "clones_unique": 143,
+          "date": "2026-12-25",
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 3176,
+          "clones_unique": 123,
+          "date": "2026-12-26",
+          "views_total": 2,
+          "views_unique": 2
+        },
+        {
+          "clones_total": 3803,
+          "clones_unique": 152,
+          "date": "2026-12-27",
+          "views_total": 8,
+          "views_unique": 2
+        },
+        {
+          "clones_total": 3352,
+          "clones_unique": 146,
+          "date": "2026-12-28",
+          "views_total": 2,
+          "views_unique": 2
+        },
+        {
+          "clones_total": 3044,
+          "clones_unique": 144,
+          "date": "2026-12-29",
+          "views_total": 5,
+          "views_unique": 5
+        },
+        {
+          "clones_total": 4570,
+          "clones_unique": 129,
+          "date": "2026-12-30",
+          "views_total": 12,
+          "views_unique": 8
+        },
+        {
+          "clones_total": 2310,
+          "clones_unique": 148,
+          "date": "2026-12-31",
+          "views_total": 10,
+          "views_unique": 2
+        },
+        {
+          "clones_total": 3179,
+          "clones_unique": 407,
+          "date": "2027-01-01",
+          "views_total": 23,
+          "views_unique": 4
+        }
+      ],
+      "traffic_error": "",
+      "traffic_status": "ok",
+      "views_14d_total": 103,
+      "views_14d_unique": 44,
+      "watchers": 4
+    },
+    {
+      "captured_at_utc": "2027-01-02T09:01:03.071392+00:00",
+      "clones_14d_total": 224,
+      "clones_14d_unique": 103,
+      "default_branch": "main",
+      "forks": 10,
+      "latest_release": null,
+      "open_issues": 2,
+      "open_pull_requests": 0,
+      "paths_error": "",
+      "paths_status": "ok",
+      "popular_paths": [
+        {
+          "count": 52,
+          "path": "/tropicsquare/tropic01",
+          "title": "Overview",
+          "uniques": 37
+        },
+        {
+          "count": 31,
+          "path": "/tropicsquare/tropic01/blob/main/doc/application_notes/ODN_TR01_app_008_sec_arch_1v1.pdf",
+          "title": "/blob/main/doc/application_notes/ODN_TR01_app_008_sec_arch_1v1.pdf",
+          "uniques": 12
+        },
+        {
+          "count": 21,
+          "path": "/tropicsquare/tropic01/tree/main/doc",
+          "title": "/tree/main/doc",
+          "uniques": 12
+        },
+        {
+          "count": 11,
+          "path": "/tropicsquare/tropic01/tree/main/doc/datasheet",
+          "title": "/tree/main/doc/datasheet",
+          "uniques": 7
+        },
+        {
+          "count": 10,
+          "path": "/tropicsquare/tropic01/blob/main/doc/security_advisories/ODR_TR01_SA_2026042000_1v2.pdf",
+          "title": "/blob/main/doc/security_advisories/ODR_TR01_SA_2026042000_1v2.pdf",
+          "uniques": 10
+        },
+        {
+          "count": 10,
+          "path": "/tropicsquare/tropic01/tree/main/doc/application_notes",
+          "title": "/tree/main/doc/application_notes",
+          "uniques": 5
+        },
+        {
+          "count": 9,
+          "path": "/tropicsquare/tropic01/blob/main/doc/pages/part-numbers.md",
+          "title": "/blob/main/doc/pages/part-numbers.md",
+          "uniques": 9
+        },
+        {
+          "count": 9,
+          "path": "/tropicsquare/tropic01/blob/main/doc/api/ODU_TR01_user_api_v1_4_0.pdf",
+          "title": "/blob/main/doc/api/ODU_TR01_user_api_v1_4_0.pdf",
+          "uniques": 2
+        },
+        {
+          "count": 8,
+          "path": "/tropicsquare/tropic01/blob/main/doc/security_advisories/ODR_TR01_SA_2026012900_1v0.pdf",
+          "title": "/blob/main/doc/security_advisories/ODR_TR01_SA_2026012900_1v0.pdf",
+          "uniques": 7
+        },
+        {
+          "count": 8,
+          "path": "/tropicsquare/tropic01/blob/main/doc/datasheet/ODD_TR01_datasheet_vA_10.pdf",
+          "title": "/blob/main/doc/datasheet/ODD_TR01_datasheet_vA_10.pdf",
+          "uniques": 5
+        }
+      ],
+      "popular_referrers": [
+        {
+          "count": 30,
+          "referrer": "github.com",
+          "uniques": 21
+        },
+        {
+          "count": 19,
+          "referrer": "Google",
+          "uniques": 11
+        },
+        {
+          "count": 15,
+          "referrer": "tropicsquare.com",
+          "uniques": 9
+        },
+        {
+          "count": 8,
+          "referrer": "tropic-ops.atlassian.net",
+          "uniques": 4
+        },
+        {
+          "count": 4,
+          "referrer": "linkedin.com",
+          "uniques": 4
+        },
+        {
+          "count": 2,
+          "referrer": "tropicsquare.github.io",
+          "uniques": 2
+        },
+        {
+          "count": 2,
+          "referrer": "laskakit.cz",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "chatgpt.com",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "referrer": "t.co",
+          "uniques": 1
+        }
+      ],
+      "pushed_at": "2026-11-26T09:49:23Z",
+      "referrers_error": "",
+      "referrers_status": "ok",
+      "repository": "tropicsquare/tropic01",
+      "stars": 122,
+      "traffic_daily": [
+        {
+          "clones_total": 0,
+          "clones_unique": 0,
+          "date": "2026-12-19",
+          "views_total": 14,
+          "views_unique": 8
+        },
+        {
+          "clones_total": 5,
+          "clones_unique": 4,
+          "date": "2026-12-20",
+          "views_total": 7,
+          "views_unique": 5
+        },
+        {
+          "clones_total": 6,
+          "clones_unique": 6,
+          "date": "2026-12-21",
+          "views_total": 22,
+          "views_unique": 15
+        },
+        {
+          "clones_total": 12,
+          "clones_unique": 9,
+          "date": "2026-12-22",
+          "views_total": 28,
+          "views_unique": 13
+        },
+        {
+          "clones_total": 16,
+          "clones_unique": 11,
+          "date": "2026-12-23",
+          "views_total": 34,
+          "views_unique": 13
+        },
+        {
+          "clones_total": 10,
+          "clones_unique": 10,
+          "date": "2026-12-24",
+          "views_total": 10,
+          "views_unique": 8
+        },
+        {
+          "clones_total": 14,
+          "clones_unique": 11,
+          "date": "2026-12-25",
+          "views_total": 8,
+          "views_unique": 8
+        },
+        {
+          "clones_total": 10,
+          "clones_unique": 4,
+          "date": "2026-12-26",
+          "views_total": 8,
+          "views_unique": 7
+        },
+        {
+          "clones_total": 14,
+          "clones_unique": 12,
+          "date": "2026-12-27",
+          "views_total": 15,
+          "views_unique": 6
+        },
+        {
+          "clones_total": 16,
+          "clones_unique": 10,
+          "date": "2026-12-28",
+          "views_total": 29,
+          "views_unique": 15
+        },
+        {
+          "clones_total": 14,
+          "clones_unique": 11,
+          "date": "2026-12-29",
+          "views_total": 74,
+          "views_unique": 15
+        },
+        {
+          "clones_total": 68,
+          "clones_unique": 11,
+          "date": "2026-12-30",
+          "views_total": 12,
+          "views_unique": 6
+        },
+        {
+          "clones_total": 14,
+          "clones_unique": 7,
+          "date": "2026-12-31",
+          "views_total": 30,
+          "views_unique": 11
+        },
+        {
+          "clones_total": 25,
+          "clones_unique": 15,
+          "date": "2027-01-01",
+          "views_total": 19,
+          "views_unique": 8
+        }
+      ],
+      "traffic_error": "",
+      "traffic_status": "ok",
+      "views_14d_total": 310,
+      "views_14d_unique": 110,
+      "watchers": 9
+    },
+    {
+      "captured_at_utc": "2027-01-02T09:01:05.161241+00:00",
+      "clones_14d_total": 69,
+      "clones_14d_unique": 36,
+      "default_branch": "main",
+      "forks": 2,
+      "latest_release": "v0.10.0",
+      "open_issues": 0,
+      "open_pull_requests": 0,
+      "paths_error": "",
+      "paths_status": "ok",
+      "popular_paths": [
+        {
+          "count": 2,
+          "path": "/tropicsquare/libtropic-arduino/blob/main/CHANGELOG.md",
+          "title": "/blob/main/CHANGELOG.md",
+          "uniques": 2
+        },
+        {
+          "count": 2,
+          "path": "/tropicsquare/libtropic-arduino/blob/main/keywords.txt",
+          "title": "/blob/main/keywords.txt",
+          "uniques": 2
+        },
+        {
+          "count": 2,
+          "path": "/tropicsquare/libtropic-arduino/commits/main/keywords.txt",
+          "title": "/commits/main/keywords.txt",
+          "uniques": 2
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/libtropic-arduino",
+          "title": "Overview",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/libtropic-arduino/blob/main/LICENSE.md",
+          "title": "/blob/main/LICENSE.md",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/libtropic-arduino/blob/main/README.md",
+          "title": "/blob/main/README.md",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/libtropic-arduino/blob/main/docs/FAQ.md",
+          "title": "/blob/main/docs/FAQ.md",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/libtropic-arduino/blob/main/docs/index.md",
+          "title": "/blob/main/docs/index.md",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/libtropic-arduino/commits/main/CHANGELOG.md",
+          "title": "/commits/main/CHANGELOG.md",
+          "uniques": 1
+        }
+      ],
+      "popular_referrers": [],
+      "pushed_at": "2026-11-18T14:35:04Z",
+      "referrers_error": "",
+      "referrers_status": "ok",
+      "repository": "tropicsquare/libtropic-arduino",
+      "stars": 3,
+      "traffic_daily": [
+        {
+          "clones_total": 1,
+          "clones_unique": 1,
+          "date": "2026-12-19",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 1,
+          "clones_unique": 1,
+          "date": "2026-12-20",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 2,
+          "clones_unique": 2,
+          "date": "2026-12-21",
+          "views_total": 5,
+          "views_unique": 3
+        },
+        {
+          "clones_total": 6,
+          "clones_unique": 5,
+          "date": "2026-12-22",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 1,
+          "clones_unique": 1,
+          "date": "2026-12-23",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 4,
+          "clones_unique": 1,
+          "date": "2026-12-24",
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 0,
+          "clones_unique": 0,
+          "date": "2026-12-25",
+          "views_total": 3,
+          "views_unique": 2
+        },
+        {
+          "clones_total": 1,
+          "clones_unique": 1,
+          "date": "2026-12-26",
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 11,
+          "clones_unique": 8,
+          "date": "2026-12-27",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 3,
+          "clones_unique": 3,
+          "date": "2026-12-28",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 31,
+          "clones_unique": 6,
+          "date": "2026-12-29",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 2,
+          "clones_unique": 2,
+          "date": "2026-12-30",
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 0,
+          "clones_unique": 0,
+          "date": "2026-12-31",
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 6,
+          "clones_unique": 5,
+          "date": "2027-01-01",
+          "views_total": 0,
+          "views_unique": 0
+        }
+      ],
+      "traffic_error": "",
+      "traffic_status": "ok",
+      "views_14d_total": 12,
+      "views_14d_unique": 9,
+      "watchers": 0
+    },
+    {
+      "captured_at_utc": "2027-01-02T09:01:07.225546+00:00",
+      "clones_14d_total": 54236,
+      "clones_14d_unique": 2041,
+      "default_branch": "public",
+      "forks": 12,
+      "latest_release": "2.7",
+      "open_issues": 5,
+      "open_pull_requests": 1,
+      "paths_error": "",
+      "paths_status": "ok",
+      "popular_paths": [
+        {
+          "count": 2,
+          "path": "/tropicsquare/ts-tvl",
+          "title": "Overview",
+          "uniques": 2
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/ts-tvl/blob/master_2025-11/tvl/README.md",
+          "title": "/blob/master_2025-11/tvl/README.md",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/ts-tvl/blob/public/LICENSE.md",
+          "title": "/blob/public/LICENSE.md",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/ts-tvl/blob/public/README.md",
+          "title": "/blob/public/README.md",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/ts-tvl/commits/public/README.md",
+          "title": "/commits/public/README.md",
+          "uniques": 1
+        }
+      ],
+      "popular_referrers": [
+        {
+          "count": 1,
+          "referrer": "chatgpt.com",
+          "uniques": 1
+        }
+      ],
+      "pushed_at": "2026-10-01T16:09:04Z",
+      "referrers_error": "",
+      "referrers_status": "ok",
+      "repository": "tropicsquare/ts-tvl",
+      "stars": 7,
+      "traffic_daily": [
+        {
+          "clones_total": 1911,
+          "clones_unique": 117,
+          "date": "2026-12-19",
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 2440,
+          "clones_unique": 124,
+          "date": "2026-12-20",
+          "views_total": 2,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 7561,
+          "clones_unique": 251,
+          "date": "2026-12-21",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 5712,
+          "clones_unique": 208,
+          "date": "2026-12-22",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 6102,
+          "clones_unique": 179,
+          "date": "2026-12-23",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 4576,
+          "clones_unique": 162,
+          "date": "2026-12-24",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 3265,
+          "clones_unique": 162,
+          "date": "2026-12-25",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 3183,
+          "clones_unique": 139,
+          "date": "2026-12-26",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 3786,
+          "clones_unique": 166,
+          "date": "2026-12-27",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 3313,
+          "clones_unique": 159,
+          "date": "2026-12-28",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 2550,
+          "clones_unique": 133,
+          "date": "2026-12-29",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 4587,
+          "clones_unique": 156,
+          "date": "2026-12-30",
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 2296,
+          "clones_unique": 150,
+          "date": "2026-12-31",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 2954,
+          "clones_unique": 198,
+          "date": "2027-01-01",
+          "views_total": 2,
+          "views_unique": 2
+        }
+      ],
+      "traffic_error": "",
+      "traffic_status": "ok",
+      "views_14d_total": 6,
+      "views_14d_unique": 5,
+      "watchers": 4
+    },
+    {
+      "captured_at_utc": "2027-01-02T09:01:09.448849+00:00",
+      "clones_14d_total": 2550,
+      "clones_14d_unique": 2072,
+      "default_branch": "master",
+      "forks": 3,
+      "latest_release": null,
+      "open_issues": 0,
+      "open_pull_requests": 0,
+      "paths_error": "",
+      "paths_status": "ok",
+      "popular_paths": [
+        {
+          "count": 7,
+          "path": "/tropicsquare/libtropic-rs/blob/04215a14e83f18c093ca6f2ba866cf916644eaa2/tropic01/src/lt_2.rs",
+          "title": "/blob/04215a14e83f18c093ca6f2ba866cf916644eaa2/tropic01/src/lt_2.rs",
+          "uniques": 1
+        },
+        {
+          "count": 5,
+          "path": "/tropicsquare/libtropic-rs",
+          "title": "Overview",
+          "uniques": 5
+        },
+        {
+          "count": 2,
+          "path": "/tropicsquare/libtropic-rs/tree/04215a14e83f18c093ca6f2ba866cf916644eaa2/tropic01/src",
+          "title": "/tree/04215a14e83f18c093ca6f2ba866cf916644eaa2/tropic01/src",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/libtropic-rs/blob/04215a14e83f18c093ca6f2ba866cf916644eaa2/tropic01-example-rpi/src/linux.rs",
+          "title": "/blob/04215a14e83f18c093ca6f2ba866cf916644eaa2/tropic01-example-rpi/src/linux.rs",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/libtropic-rs/blob/04215a14e83f18c093ca6f2ba866cf916644eaa2/tropic01/src/crypto.rs",
+          "title": "/blob/04215a14e83f18c093ca6f2ba866cf916644eaa2/tropic01/src/crypto.rs",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/libtropic-rs/blob/04215a14e83f18c093ca6f2ba866cf916644eaa2/tropic01/src/lib.rs",
+          "title": "/blob/04215a14e83f18c093ca6f2ba866cf916644eaa2/tropic01/src/lib.rs",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/libtropic-rs/blob/master/README.md",
+          "title": "/blob/master/README.md",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/libtropic-rs/blob/master/tropic01-example-rpi/README.md",
+          "title": "/blob/master/tropic01-example-rpi/README.md",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/libtropic-rs/commits",
+          "title": "/commits",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/libtropic-rs/commits/master/README.md",
+          "title": "/commits/master/README.md",
+          "uniques": 1
+        }
+      ],
+      "popular_referrers": [
+        {
+          "count": 3,
+          "referrer": "github.com",
+          "uniques": 3
+        }
+      ],
+      "pushed_at": "2026-12-11T22:35:42Z",
+      "referrers_error": "",
+      "referrers_status": "ok",
+      "repository": "tropicsquare/libtropic-rs",
+      "stars": 11,
+      "traffic_daily": [
+        {
+          "clones_total": 155,
+          "clones_unique": 152,
+          "date": "2026-12-19",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 64,
+          "clones_unique": 63,
+          "date": "2026-12-20",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 50,
+          "clones_unique": 50,
+          "date": "2026-12-21",
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 154,
+          "clones_unique": 146,
+          "date": "2026-12-22",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 159,
+          "clones_unique": 154,
+          "date": "2026-12-23",
+          "views_total": 11,
+          "views_unique": 2
+        },
+        {
+          "clones_total": 294,
+          "clones_unique": 296,
+          "date": "2026-12-24",
+          "views_total": 2,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 210,
+          "clones_unique": 205,
+          "date": "2026-12-25",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 264,
+          "clones_unique": 253,
+          "date": "2026-12-26",
+          "views_total": 2,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 449,
+          "clones_unique": 419,
+          "date": "2026-12-27",
+          "views_total": 5,
+          "views_unique": 4
+        },
+        {
+          "clones_total": 187,
+          "clones_unique": 182,
+          "date": "2026-12-28",
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 118,
+          "clones_unique": 114,
+          "date": "2026-12-29",
+          "views_total": 3,
+          "views_unique": 2
+        },
+        {
+          "clones_total": 247,
+          "clones_unique": 237,
+          "date": "2026-12-30",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 112,
+          "clones_unique": 110,
+          "date": "2026-12-31",
+          "views_total": 2,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 87,
+          "clones_unique": 86,
+          "date": "2027-01-01",
+          "views_total": 0,
+          "views_unique": 0
+        }
+      ],
+      "traffic_error": "",
+      "traffic_status": "ok",
+      "views_14d_total": 27,
+      "views_14d_unique": 10,
+      "watchers": 5
+    },
+    {
+      "captured_at_utc": "2027-01-02T09:01:11.642659+00:00",
+      "clones_14d_total": 24,
+      "clones_14d_unique": 22,
+      "default_branch": "main",
+      "forks": 3,
+      "latest_release": null,
+      "open_issues": 0,
+      "open_pull_requests": 0,
+      "paths_error": "",
+      "paths_status": "ok",
+      "popular_paths": [
+        {
+          "count": 1,
+          "path": "/tropicsquare/libtropic-go",
+          "title": "Overview",
+          "uniques": 1
+        }
+      ],
+      "popular_referrers": [],
+      "pushed_at": "2026-11-27T12:51:29Z",
+      "referrers_error": "",
+      "referrers_status": "ok",
+      "repository": "tropicsquare/libtropic-go",
+      "stars": 3,
+      "traffic_daily": [
+        {
+          "clones_total": 0,
+          "clones_unique": 0,
+          "date": "2026-12-19",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 1,
+          "clones_unique": 1,
+          "date": "2026-12-20",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 4,
+          "clones_unique": 4,
+          "date": "2026-12-21",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 5,
+          "clones_unique": 3,
+          "date": "2026-12-22",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 4,
+          "clones_unique": 4,
+          "date": "2026-12-23",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 0,
+          "clones_unique": 0,
+          "date": "2026-12-24",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 0,
+          "clones_unique": 0,
+          "date": "2026-12-25",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 1,
+          "clones_unique": 1,
+          "date": "2026-12-26",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 2,
+          "clones_unique": 2,
+          "date": "2026-12-27",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 2,
+          "clones_unique": 2,
+          "date": "2026-12-28",
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 3,
+          "clones_unique": 3,
+          "date": "2026-12-29",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 1,
+          "clones_unique": 1,
+          "date": "2026-12-30",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 0,
+          "clones_unique": 0,
+          "date": "2026-12-31",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 1,
+          "clones_unique": 1,
+          "date": "2027-01-01",
+          "views_total": 0,
+          "views_unique": 0
+        }
+      ],
+      "traffic_error": "",
+      "traffic_status": "ok",
+      "views_14d_total": 1,
+      "views_14d_unique": 1,
+      "watchers": 1
+    },
+    {
+      "captured_at_utc": "2027-01-02T09:01:13.687941+00:00",
+      "clones_14d_total": 141,
+      "clones_14d_unique": 37,
+      "default_branch": "public",
+      "forks": 3,
+      "latest_release": null,
+      "open_issues": 0,
+      "open_pull_requests": 0,
+      "paths_error": "",
+      "paths_status": "ok",
+      "popular_paths": [
+        {
+          "count": 9,
+          "path": "/tropicsquare/ts-tr01-app",
+          "title": "Overview",
+          "uniques": 8
+        },
+        {
+          "count": 2,
+          "path": "/tropicsquare/ts-tr01-app/blob/public/main/cmd_l3.c",
+          "title": "/blob/public/main/cmd_l3.c",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/ts-tr01-app/blob/public/.gitmodules",
+          "title": "/blob/public/.gitmodules",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/ts-tr01-app/blob/public/CHANGELOG.md",
+          "title": "/blob/public/CHANGELOG.md",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/ts-tr01-app/blob/public/CMakeLists.txt",
+          "title": "/blob/public/CMakeLists.txt",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/ts-tr01-app/blob/public/README.md",
+          "title": "/blob/public/README.md",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/ts-tr01-app/blob/public/main/main.c",
+          "title": "/blob/public/main/main.c",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/ts-tr01-app/blob/public/main/tls.c",
+          "title": "/blob/public/main/tls.c",
+          "uniques": 1
+        },
+        {
+          "count": 1,
+          "path": "/tropicsquare/ts-tr01-app/tree/public/main",
+          "title": "/tree/public/main",
+          "uniques": 1
+        }
+      ],
+      "popular_referrers": [
+        {
+          "count": 7,
+          "referrer": "github.com",
+          "uniques": 6
+        },
+        {
+          "count": 1,
+          "referrer": "Google",
+          "uniques": 1
+        }
+      ],
+      "pushed_at": "2026-10-07T11:56:39Z",
+      "referrers_error": "",
+      "referrers_status": "ok",
+      "repository": "tropicsquare/ts-tr01-app",
+      "stars": 7,
+      "traffic_daily": [
+        {
+          "clones_total": 1,
+          "clones_unique": 1,
+          "date": "2026-12-19",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 2,
+          "clones_unique": 2,
+          "date": "2026-12-20",
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 5,
+          "clones_unique": 5,
+          "date": "2026-12-21",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 6,
+          "clones_unique": 4,
+          "date": "2026-12-22",
+          "views_total": 4,
+          "views_unique": 3
+        },
+        {
+          "clones_total": 1,
+          "clones_unique": 1,
+          "date": "2026-12-23",
+          "views_total": 4,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 1,
+          "clones_unique": 1,
+          "date": "2026-12-24",
+          "views_total": 3,
+          "views_unique": 2
+        },
+        {
+          "clones_total": 107,
+          "clones_unique": 5,
+          "date": "2026-12-25",
+          "views_total": 1,
+          "views_unique": 1
+        },
+        {
+          "clones_total": 1,
+          "clones_unique": 1,
+          "date": "2026-12-26",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 2,
+          "clones_unique": 2,
+          "date": "2026-12-27",
+          "views_total": 2,
+          "views_unique": 2
+        },
+        {
+          "clones_total": 2,
+          "clones_unique": 2,
+          "date": "2026-12-28",
+          "views_total": 3,
+          "views_unique": 3
+        },
+        {
+          "clones_total": 5,
+          "clones_unique": 5,
+          "date": "2026-12-29",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 2,
+          "clones_unique": 2,
+          "date": "2026-12-30",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 3,
+          "clones_unique": 3,
+          "date": "2026-12-31",
+          "views_total": 0,
+          "views_unique": 0
+        },
+        {
+          "clones_total": 3,
+          "clones_unique": 3,
+          "date": "2027-01-01",
+          "views_total": 0,
+          "views_unique": 0
+        }
+      ],
+      "traffic_error": "",
+      "traffic_status": "ok",
+      "views_14d_total": 18,
+      "views_14d_unique": 12,
+      "watchers": 0
+    }
+  ],
+  "run": {
+    "completed_at_utc": "2027-01-02T09:01:14.307757+00:00",
+    "repositories_total": 7,
+    "repositories_with_paths": 7,
+    "repositories_with_referrers": 7,
+    "repositories_with_traffic": 7,
+    "status": "success"
+  }
+}
